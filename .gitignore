@@ -1,0 +1,4 @@
+qrcodes/
+__pycache__/
+*.pyc
+.venv/
